@@ -1,0 +1,5 @@
+{
+  "name": "Text Reader & Visualizer",
+  "description": "Load a text file, look up definitions, visualize scenes, and listen to text with TTS.",
+  "requestFramePermissions": []
+}
